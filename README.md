@@ -1,5 +1,5 @@
 # Credit_Card_Financial_Dashboard
-PowerBI Dashboard
+
 OBJECTIVE:
 
 To develop an interactive Power BI dashboard that delivers real-time insights into credit card performance metrics, enabling effective monitoring and decision-making.
