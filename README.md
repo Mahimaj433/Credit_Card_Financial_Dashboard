@@ -11,7 +11,7 @@ FEATURES: -Weekly and YTD analysis of revenue, transactions, and customer trends
 
 -Key KPIs: Activation rate, delinquency rate, interest earned, and more
 
-#INSIGHTS: -Revenue increased by 28.8% WoW
+ INSIGHTS: -Revenue increased by 28.8% WoW
 
 -YTD Revenue: $57M, Interest: $8M, Transactions: $46M
 
