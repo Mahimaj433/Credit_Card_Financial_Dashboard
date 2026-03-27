@@ -3,6 +3,7 @@
 OBJECTIVE:
 
 To develop an interactive Power BI dashboard that delivers real-time insights into credit card performance metrics, enabling effective monitoring and decision-making.
+
 FEATURES: -Weekly and YTD analysis of revenue, transactions, and customer trends
 
 -SQL-based data processing for clean and accurate reporting
